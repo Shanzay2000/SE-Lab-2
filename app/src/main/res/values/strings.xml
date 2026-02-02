@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ListCity</string>
+    <string name="content_view">sample_text</string>
+    <string name="add_city_button">ADD CITY</string>
+    <string name="delete_button">DELETE CITY</string>
+    <string name="textView2">ListyCity</string>
+    <string name="input_city">City name</string>
+    <string name="city_input">Type city name</string>
+    <string name="confirm_button">CONFIRM</string>
+</resources>
